@@ -48,3 +48,7 @@ Clients with OAuth sign-in only need the endpoint. Create API keys in your AutoD
 - [Step-by-step setup](https://autodispo.app/en/mcp-setup)
 - [Machine-readable description](https://autodispo.app/.well-known/mcp.json)
 - Support: support@autodispo.app
+
+## License
+
+The files in this repository are MIT licensed. The hosted AutoDispo service and its source code are not part of it.
